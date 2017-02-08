@@ -1,5 +1,5 @@
 # Leaflet utils #
-Its a set of helper functions to create geographic visualizations in leaflet
+Its a set of helper functions to create geographic visualizations in [leafletJS](http://www.leafletjs.com)
 
 # How to use #
 * Install dependecy with npm
