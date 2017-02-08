@@ -11,6 +11,17 @@ Its a set of helper functions to create geographic visualizations in [leafletJS]
 var leaflet_utils = require("tabula_leaflet_utils");
 var map_helper = new leaflet_utils.MapRenderer();
 ```
+The MapRenderer object can also save different styles for rendering
+```javascript
+var map_helper = new leaflet_utils.MapRenderer(
+  {
+    circleOptions : ..., //Options for the circles to be rendered
+    hover_style : ..., //Style when a feature is hovered
+    selected_style : ...,//Style when a feature is selected
+    unselected_style : ...//Style when a feature is unselected
+  }
+);
+```
 ## Helper functions ##
 ### Render Polygon ###
 ```javascript
