@@ -24,11 +24,29 @@ var map_helper = new leaflet_utils.MapRenderer(
 ```
 ## Helper functions ##
 ### Render Polygon ###
+To render polygons, use the helper function giving the map instance and the geojson
 ```javascript
-renderPolygon(
+map_helper.renderPolygon(
   {
     map : myMap, //Instance of L.map
     json : myJson //JS Object
+  }
+);
+```
+To create basic interaction for hovering, use callbacks for mouseover and mouseout
+```javascript
+map_helper.renderPolygon(
+  {
+    map : myMap, //Instance of L.map
+    json : myJson, //JS Object
+    mouseover : function(e)
+    {
+      e.target.setStyle(map_helper.hover_style);
+    },
+    mouseout : function(e)
+    {
+      e.target.setStyle(map_helper.unselected_style);
+    }
   }
 )
 ```
